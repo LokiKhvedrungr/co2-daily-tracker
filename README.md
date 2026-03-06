@@ -13,5 +13,8 @@ Every day answer 5 simple questions about your habits, see how much CO₂ you br
 - Beautiful console output with emojis
 
 ### How to run:
+1. Download ZIP or clone repo
+2. Open Terminal
+3. cd into the folder
+4. python3 main.py
 
-python3 main.py
